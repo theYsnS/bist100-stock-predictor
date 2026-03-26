@@ -1,0 +1,21 @@
+data:
+  ticker: "XU100.IS"
+  start_date: "2020-01-01"
+  sequence_length: 60
+  test_ratio: 0.2
+
+model:
+  lstm_units: [128, 64]
+  dropout_rate: 0.2
+  learning_rate: 0.001
+  bidirectional: true
+
+training:
+  epochs: 100
+  batch_size: 32
+  validation_split: 0.1
+  early_stopping_patience: 15
+
+backtesting:
+  initial_capital: 100000
+  commission: 0.001
